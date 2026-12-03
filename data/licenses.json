@@ -1,0 +1,14 @@
+[
+  {
+    "sku": "M365-E3",
+    "name": "Microsoft 365 E3"
+  },
+  {
+    "sku": "M365-E5",
+    "name": "Microsoft 365 E5"
+  },
+  {
+    "sku": "VISIO",
+    "name": "Visio Plan 2"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "low_disk_free_percent": 15,
+  "low_disk_free_gb": 20,
+  "stale_checkin_days": 14,
+  "minimum_os": {
+    "Windows 10": "22H2",
+    "Windows 11": "23H2",
+    "macOS": "14.0"
+  }
+}
