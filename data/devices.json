@@ -1,0 +1,72 @@
+[
+  {
+    "hostname": "LAP-1042",
+    "os_name": "Windows 11",
+    "os_version": "24H2",
+    "last_checkin": "2026-11-28",
+    "disk_free_gb": 180,
+    "disk_total_gb": 512,
+    "assigned_user": "mpatel",
+    "encryption_enabled": true
+  },
+  {
+    "hostname": "LAP-1108",
+    "os_name": "Windows 11",
+    "os_version": "24H2",
+    "last_checkin": "2026-11-30",
+    "disk_free_gb": 12,
+    "disk_total_gb": 256,
+    "assigned_user": "lromero",
+    "encryption_enabled": true
+  },
+  {
+    "hostname": "LAP-0988",
+    "os_name": "Windows 10",
+    "os_version": "21H2",
+    "last_checkin": "2026-11-25",
+    "disk_free_gb": 90,
+    "disk_total_gb": 256,
+    "assigned_user": "cdalton",
+    "encryption_enabled": true
+  },
+  {
+    "hostname": "DSK-2210",
+    "os_name": "Windows 11",
+    "os_version": "23H2",
+    "last_checkin": "2026-10-01",
+    "disk_free_gb": 400,
+    "disk_total_gb": 512,
+    "assigned_user": "pnair",
+    "encryption_enabled": true
+  },
+  {
+    "hostname": "LAP-1302",
+    "os_name": "Windows 10",
+    "os_version": "21H2",
+    "last_checkin": "2026-09-01",
+    "disk_free_gb": 8,
+    "disk_total_gb": 128,
+    "assigned_user": "unassigned",
+    "encryption_enabled": false
+  },
+  {
+    "hostname": "MAC-0144",
+    "os_name": "macOS",
+    "os_version": "13.6",
+    "last_checkin": "2026-11-29",
+    "disk_free_gb": 150,
+    "disk_total_gb": 500,
+    "assigned_user": "sokonkwo",
+    "encryption_enabled": true
+  },
+  {
+    "hostname": "LAP-1510",
+    "os_name": "Windows 11",
+    "os_version": "23H2",
+    "last_checkin": "2026-11-20",
+    "disk_free_gb": 18,
+    "disk_total_gb": 64,
+    "assigned_user": "mpatel",
+    "encryption_enabled": true
+  }
+]

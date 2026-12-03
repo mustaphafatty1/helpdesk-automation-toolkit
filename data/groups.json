@@ -1,0 +1,34 @@
+[
+  {
+    "name": "All-Staff",
+    "description": "Everyone with an active account"
+  },
+  {
+    "name": "Engineering",
+    "description": "Engineering department"
+  },
+  {
+    "name": "Sales",
+    "description": "Sales department"
+  },
+  {
+    "name": "Finance",
+    "description": "Finance department"
+  },
+  {
+    "name": "IT",
+    "description": "IT department"
+  },
+  {
+    "name": "HR",
+    "description": "Human resources"
+  },
+  {
+    "name": "VPN-Users",
+    "description": "Remote access VPN"
+  },
+  {
+    "name": "Helpdesk-Operators",
+    "description": "Help desk tool access"
+  }
+]

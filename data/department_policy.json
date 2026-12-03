@@ -1,0 +1,22 @@
+{
+  "Engineering": {
+    "groups": ["All-Staff", "Engineering", "VPN-Users"],
+    "licenses": ["M365-E3", "VISIO"]
+  },
+  "Sales": {
+    "groups": ["All-Staff", "Sales", "VPN-Users"],
+    "licenses": ["M365-E3"]
+  },
+  "Finance": {
+    "groups": ["All-Staff", "Finance", "VPN-Users"],
+    "licenses": ["M365-E3"]
+  },
+  "IT": {
+    "groups": ["All-Staff", "IT", "VPN-Users", "Helpdesk-Operators"],
+    "licenses": ["M365-E5"]
+  },
+  "HR": {
+    "groups": ["All-Staff", "HR", "VPN-Users"],
+    "licenses": ["M365-E3"]
+  }
+}

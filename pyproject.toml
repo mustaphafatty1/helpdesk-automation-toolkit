@@ -1,0 +1,27 @@
+[project]
+name = "helpdesk-toolkit"
+version = "1.0.0"
+description = "Mock IT help desk toolkit for onboarding, offboarding, password resets, and device inventory."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "Help Desk Automation Toolkit contributors"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.2"]
+
+[project.scripts]
+helpdesk = "helpdesk.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "src"]
+addopts = "-q --import-mode=importlib"
