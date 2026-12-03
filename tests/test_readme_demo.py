@@ -7,7 +7,7 @@ import sys
 
 from helpdesk.passwords import verify_password
 from helpdesk.sqlite_directory import open_database
-from tests.conftest import DATA_DIR, ROOT
+from tests.support import DATA_DIR, ROOT
 
 
 def _run(args: list[str], cwd):

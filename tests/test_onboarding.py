@@ -6,7 +6,7 @@ from helpdesk.errors import BatchRejected
 from helpdesk.onboarding import onboard_file
 from helpdesk.passwords import verify_password
 from helpdesk.policy import load_department_policies
-from tests.conftest import DATA_DIR, NOW
+from tests.support import DATA_DIR, NOW
 
 
 def _policies():

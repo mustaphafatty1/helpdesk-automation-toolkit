@@ -12,7 +12,7 @@ from helpdesk.inventory import (
     version_older,
 )
 from helpdesk.policy import load_inventory_policy
-from tests.conftest import DATA_DIR, NOW
+from tests.support import DATA_DIR, NOW
 
 AS_OF = date(2026, 12, 1)
 EXPECTED_FLAGS = {

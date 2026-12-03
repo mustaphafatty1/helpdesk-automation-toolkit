@@ -2,7 +2,7 @@ import pytest
 
 from helpdesk.errors import UserNotFound
 from helpdesk.offboarding import offboard_user
-from tests.conftest import NOW
+from tests.support import NOW
 
 
 def test_offboard_disables_and_reclaims_access(directory):

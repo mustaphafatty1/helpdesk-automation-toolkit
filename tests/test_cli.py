@@ -4,7 +4,7 @@ import re
 from helpdesk.cli import main
 from helpdesk.passwords import verify_password
 from helpdesk.sqlite_directory import open_database
-from tests.conftest import DATA_DIR
+from tests.support import DATA_DIR
 
 
 def test_init_show_onboard_and_masked_password(tmp_path, capsys):

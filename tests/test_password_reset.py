@@ -4,7 +4,7 @@ from helpdesk.errors import AccountDisabled, IdentityCheckFailed
 from helpdesk.offboarding import offboard_user
 from helpdesk.password_reset import reset_password
 from helpdesk.passwords import verify_password
-from tests.conftest import NOW
+from tests.support import NOW
 
 
 def test_failed_check_does_not_change_the_account_or_say_which_fact_was_wrong(directory):
